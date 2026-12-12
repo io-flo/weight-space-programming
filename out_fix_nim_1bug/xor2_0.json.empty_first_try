@@ -1,0 +1,1 @@
+{"task": "xor2", "seed": 0, "planted": 1, "exact": false, "frac": 0.0, "frac_before": 0.75, "edits": null, "err": "no JSON found", "usage": {"prompt_tokens": 277, "completion_tokens": 2550, "total_tokens": 2827, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 2549}}, "secs": 45, "text": ""}

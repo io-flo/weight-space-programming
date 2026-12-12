@@ -1,0 +1,1 @@
+{"task": "sort3b", "k": 2, "exact": false, "frac": 0.0, "err": "no JSON found", "usage": {"prompt_tokens": 316, "completion_tokens": 48000, "total_tokens": 48316, "prompt_tokens_details": {"cached_tokens": 256}, "completion_tokens_details": {"accepted_prediction_tokens": null, "reasoning_tokens": 47998, "rejected_prediction_tokens": null}}, "text": ""}

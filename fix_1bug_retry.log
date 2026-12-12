@@ -1,0 +1,14 @@
+fix level, 1 planted bug(s), model z-ai/glm-5.3-flash via NIM
+task        fixed  bit-acc before->after  edits(avg)  errors
+and3       2/3         0.792 -> 0.958         1.0  
+xor2       3/3         0.583 -> 1.000         1.0  
+parity3    3/3         0.625 -> 1.000         1.0  
+parity4    3/3         0.667 -> 1.000         1.0  
+majority5  2/3         0.812 -> 0.896         1.0  
+gt2        3/3         0.521 -> 1.000         1.0  
+add2       3/3         0.917 -> 1.000         1.0  
+pop_mod3   2/3         0.823 -> 0.896         0.7  
+mult2      3/3         0.901 -> 1.000         1.0  
+gt3        3/3         0.906 -> 1.000         1.0  
+TOTAL fixed 27/30;  of fixed, minimal edit (<= planted): 27/27
+avg completion tokens: 5340

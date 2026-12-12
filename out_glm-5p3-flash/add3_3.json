@@ -1,0 +1,1 @@
+{"task": "add3", "k": 3, "exact": false, "frac": 0.0, "err": "no JSON found", "usage": {"prompt_tokens": 325, "completion_tokens": 48000, "total_tokens": 48325, "prompt_tokens_details": {"cached_tokens": 324}, "completion_tokens_details": {"accepted_prediction_tokens": null, "reasoning_tokens": 48000, "rejected_prediction_tokens": null}}, "text": ""}

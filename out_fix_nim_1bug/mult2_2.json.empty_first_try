@@ -1,0 +1,1 @@
+{"task": "mult2", "seed": 2, "planted": 1, "exact": false, "frac": 0.0, "frac_before": 0.984375, "edits": null, "err": "no JSON found", "usage": {"prompt_tokens": 654, "completion_tokens": 9628, "total_tokens": 10282, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 9627}}, "secs": 128, "text": ""}
